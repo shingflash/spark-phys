@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.log
+*_frames.npy
+*.raw
+results_camera_verify/
+results_camera_verify_multi/
